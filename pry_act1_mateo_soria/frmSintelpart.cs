@@ -10,14 +10,19 @@ using System.Windows.Forms;
 
 namespace pry_act1_mateo_soria
 {
-    public partial class frmBienvenida : Form
+    public partial class frmSintelpart : Form
     {
-        public frmBienvenida()
+        public frmSintelpart()
         {
             InitializeComponent();
         }
 
         private void lblSintepartSRL_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lblBienvenido_Click(object sender, EventArgs e)
         {
 
         }
